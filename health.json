@@ -1,0 +1,178 @@
+{
+  "status": "ok",
+  "mode": "always_on_static",
+  "service": "progressos-radar",
+  "generated_at": "2026-12-19T11:41:13.901173+00:00",
+  "is_collecting": false,
+  "gemini_configured": true,
+  "github_configured": true,
+  "youtube_configured": true,
+  "gemini_daily_budget": 120,
+  "total_discoveries": 4354,
+  "total_bookmarks": 0,
+  "total_follows": 0,
+  "total_trends": 190,
+  "gemini_requests_today": 9,
+  "recent_runs": [
+    {
+      "connector": "youtube",
+      "status": "success",
+      "items_fetched": 42,
+      "items_upserted": 42,
+      "finished_at": "2026-12-19T11:40:55.214370+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "community",
+      "status": "success",
+      "items_fetched": 16,
+      "items_upserted": 16,
+      "finished_at": "2026-12-19T11:40:48.495121+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "rss",
+      "status": "success",
+      "items_fetched": 33,
+      "items_upserted": 33,
+      "finished_at": "2026-12-19T11:40:47.815830+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "arxiv",
+      "status": "success",
+      "items_fetched": 14,
+      "items_upserted": 14,
+      "finished_at": "2026-12-19T11:40:40.023916+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "huggingface",
+      "status": "success",
+      "items_fetched": 15,
+      "items_upserted": 15,
+      "finished_at": "2026-12-19T11:40:39.672541+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "hackernews",
+      "status": "success",
+      "items_fetched": 28,
+      "items_upserted": 28,
+      "finished_at": "2026-12-19T11:40:39.464770+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "github",
+      "status": "success",
+      "items_fetched": 52,
+      "items_upserted": 52,
+      "finished_at": "2026-12-19T11:40:36.310966+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "youtube",
+      "status": "success",
+      "items_fetched": 39,
+      "items_upserted": 39,
+      "finished_at": "2026-12-19T04:29:47.933859+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "community",
+      "status": "success",
+      "items_fetched": 16,
+      "items_upserted": 16,
+      "finished_at": "2026-12-19T04:29:45.264640+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "rss",
+      "status": "success",
+      "items_fetched": 33,
+      "items_upserted": 33,
+      "finished_at": "2026-12-19T04:29:44.523211+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "arxiv",
+      "status": "success",
+      "items_fetched": 0,
+      "items_upserted": 0,
+      "finished_at": "2026-12-19T04:29:37.121262+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "huggingface",
+      "status": "success",
+      "items_fetched": 15,
+      "items_upserted": 15,
+      "finished_at": "2026-12-19T04:28:50.104227+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "hackernews",
+      "status": "success",
+      "items_fetched": 28,
+      "items_upserted": 28,
+      "finished_at": "2026-12-19T04:28:49.886919+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "github",
+      "status": "success",
+      "items_fetched": 39,
+      "items_upserted": 39,
+      "finished_at": "2026-12-19T04:28:45.904712+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "youtube",
+      "status": "success",
+      "items_fetched": 43,
+      "items_upserted": 43,
+      "finished_at": "2026-12-18T23:26:35.626147+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "community",
+      "status": "success",
+      "items_fetched": 16,
+      "items_upserted": 16,
+      "finished_at": "2026-12-18T23:26:32.946411+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "rss",
+      "status": "success",
+      "items_fetched": 33,
+      "items_upserted": 33,
+      "finished_at": "2026-12-18T23:26:32.443610+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "arxiv",
+      "status": "success",
+      "items_fetched": 14,
+      "items_upserted": 14,
+      "finished_at": "2026-12-18T23:26:26.117111+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "huggingface",
+      "status": "success",
+      "items_fetched": 15,
+      "items_upserted": 15,
+      "finished_at": "2026-12-18T23:26:25.647432+00:00",
+      "error_message": null
+    },
+    {
+      "connector": "hackernews",
+      "status": "success",
+      "items_fetched": 28,
+      "items_upserted": 28,
+      "finished_at": "2026-12-18T23:26:25.516551+00:00",
+      "error_message": null
+    }
+  ]
+}
